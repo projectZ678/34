@@ -1,0 +1,1 @@
+   chmod +x build.sh make_zip.sh
